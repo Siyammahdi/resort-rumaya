@@ -1,0 +1,6 @@
+{
+  "name": "Rumaya - Boutique Hotel & Resort",
+  "description": "A refined and elegant website for boutique hotels, luxury resorts, and private retreats, crafted to showcase suites, dining, wellness, and curated guest experiences with calm elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
